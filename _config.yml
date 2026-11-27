@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "contrast" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "air" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Don Li"
 title_separator          : "-"
 name                     : &name "Don Li"
@@ -26,7 +26,7 @@ author:
   avatar           : "univ_photo.jpg"
   name             : "Don Li"
   pronouns         : # example: "she/her"  
-  bio              : "MS Candidate, Statistics & Data Science"
+  bio              : "MS Candidate, Statistics & Data Science (Dept. Mathematics & Statistics)"
   location         : "Portland, OR, USA"
   employer         : "Portland State University"
   uri              : # URL
@@ -51,7 +51,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "https://github.com/donlipdx-engr"
+  github           : "donlipdx-engr"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
