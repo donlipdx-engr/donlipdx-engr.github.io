@@ -15,3 +15,7 @@ CV available upon request (don@pdx.edu)
 
 * *MS* Statistics & Data Science, Portland State University -- Expected 2028
 * *BS* Mathematics & University Honors, *Cum Laude*, Portland State University -- 2026
+
+# News
+
+* October 2026 -- [ADACT: PDE-Constrained Thermal Hardware/Software Co-Design Adjoint-Driven Optimal Control via Finite Difference Discretization](https://arxiv.org/abs/2610.35569) is posted as a preprint on arXiv.
