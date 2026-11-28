@@ -14,4 +14,4 @@ redirect_from:
 CV available upon request (don@pdx.edu)
 
 * *MS* Statistics & Data Science, Portland State University -- Expected 2028
-* *BS* Mathematics & University Honors, Portland State University -- 2026
+* *BS* Mathematics & University Honors, *Cum Laude*, Portland State University -- 2026
