@@ -15,6 +15,8 @@ CV available upon request (don@pdx.edu)
 
 * *MS* Statistics & Data Science, Portland State University -- Expected 2028
 * *BS* Mathematics & University Honors, *Cum Laude*, Portland State University -- 2026
+  * Honors Thesis: [Uniform Stability of Katyusha in Strongly-Convex Settings](https://pdxscholar.library.pdx.edu/honorstheses/1799/)
+  * Advisor: [Prof. Dacian N. Daescu](https://web.pdx.edu/~daescu/)
 
 # News
 
