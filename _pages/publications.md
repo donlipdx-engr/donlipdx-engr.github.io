@@ -16,7 +16,7 @@ author_profile: true
 ## Preprints/Working Papers
 
 1. **Li, D.** ADACT: PDE-Constrained Thermal Hardware/Software Co-Design Adjoint-Driven Optimal Control via Finite Difference Discretization. [online] arXiv 2610.35569. Available at: https://arxiv.org/abs/2610.35569. 2026.
-2. **Li, D.** Q-MINO: A Minimal-Norm Optimizer for Quantization-Aware Training. [online] arXiv 2610.00738. Available at: https://arxiv.org/abs/2610.00738. 2026.
+2. **Li, D.** Q-MINO: A Minimal-Norm Method for Quantization-Aware Training. [online] arXiv 2610.00738. Available at: https://arxiv.org/abs/2610.00738. 2026.
 3. **Li, D.** Toward Well-Posed Problems in the Social Sciences: Hadamard’s Criteria as Epistemic Guardrails. [online] arXiv 2609.22321. Available at: https://arxiv.org/html/2609.22321v1. 2026.
 4. **Li, D.** On the Condition Number Upper Bound of the L-BFGS Inverse Hessian Approximation Matrix with a Two-Sided Geometric Envelope Safeguarding Mechanism. [online] arXiv 2607.05836. Available at: https://arxiv.org/abs/2607.05836. 2026. Submitted as a Contributed Lecture at [SIAM Conference on Applied Linear Algebra (LA27)](https://www.siam.org/conferences-events/siam-conferences/la27/).
 5. **Li, D.** and Daescu, D.N. A Unified Lyapunov-IQC Framework for Uniform Stability of Smooth Quadratic First-Order Accelerated Optimizers. [online] arXiv 2605.08488. Available at: \\ https://arxiv.org/abs/2605.08488. 2026.
