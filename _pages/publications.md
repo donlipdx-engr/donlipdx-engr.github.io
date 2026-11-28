@@ -13,6 +13,16 @@ author_profile: true
 
 1. **Li, D.** A Proposed Ehrenfeucht-Fraïssé Game Model for Natural Language Processing Generative Adversarial Networks. *Anthós*, *14*(1), 68–80, 2025.
 
+## Preprints/Working Papers
+
+1. **Li, D.** A Discipline Saddle Programming Formulation of Godunov's Scheme. In Preparation. Intended as Submission as Conference Paper to [The 25th International Conference of Numerical Analysis and Applied Mathematics (ICNAAM 2027)](https://icnaam.org/).
+2. **Li, D.** DORM L-BFGS: A Diagonally-Scaled Optimal Recursive Momentum Multi-Batch Quasi-Newton Method Without Full-Batch Gradient Snapshots or Sample Overlap. In Preparation.
+3. **Li, D.** ADACT: PDE-Constrained Thermal Hardware/Software Co-Design Adjoint-Driven Optimal Control via Finite Difference Discretization. [online] arXiv 2610.35569. Available at: https://arxiv.org/abs/2610.35569. 2026.
+4. **Li, D.** Q-MINO: A Minimal-Norm Optimizer for Quantization-Aware Training. [online] arXiv 2610.00738. Available at: https://arxiv.org/abs/2610.00738. 2026.
+5. **Li, D.** Toward Well-Posed Problems in the Social Sciences: Hadamard’s Criteria as Epistemic Guardrails. [online] arXiv 2609.22321. Available at: https://arxiv.org/html/2609.22321v1. 2026.
+6. **Li, D.** On the Condition Number Upper Bound of the L-BFGS Inverse Hessian Approximation Matrix with a Two-Sided Geometric Envelope Safeguarding Mechanism. [online] arXiv 2607.05836. Available at: https://arxiv.org/abs/2607.05836. 2026. Submitted as a Contributed Lecture at [SIAM Conference on Applied Linear Algebra (LA27)](https://www.siam.org/conferences-events/siam-conferences/la27/).
+7. **Li, D.** and Daescu, D.N. A Unified Lyapunov-IQC Framework for Uniform Stability of Smooth Quadratic First-Order Accelerated Optimizers. [online] arXiv 2605.08488. Available at: \\ https://arxiv.org/abs/2605.08488. 2026.
+
 
 {% include base_path %}
 
