@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-**Biography:** I am a first-year MS candidate in statistics and data science at Portland State University (PSU), where I likewise did my undergraduate studies (*BS*, Mathematics & University Honors, *Cum Laude* -- 2026). I have worked on [control-theoretic algorithmic generalization guarantees](https://arxiv.org/abs/2605.08488), [quasi-Newton optimization](https://arxiv.org/abs/2607.05836), and [hardware-efficient ML](https://arxiv.org/abs/2610.00738), among other problems.
+**Biography:** I am a first-year MS candidate in statistics and data science at Portland State University (PSU), where I likewise did my undergraduate studies (*BS*, Mathematics & University Honors, *Cum Laude* -- 2026), advised by [Dr. Dacian N. Daescu](https://web.pdx.edu/~daescu/). I have worked on [control-theoretic algorithmic generalization guarantees](https://arxiv.org/abs/2605.08488), [quasi-Newton optimization](https://arxiv.org/abs/2607.05836), and [hardware-efficient ML](https://arxiv.org/abs/2610.00738), among other problems. My current active working papers concern stochastic multi-batch quasi-Newton optimization and SciML-conducive conic programming for numerical PDE solvers.
 
 **Research Interests:** Optimization (Theory) • Numerical Analysis/Methods (for PDEs) • Machine Learning (Foundations) • Scientific Computing
 
@@ -21,3 +21,5 @@ redirect_from:
 # News
 
 * October 2026 -- [ADACT: PDE-Constrained Thermal Hardware/Software Co-Design Adjoint-Driven Optimal Control via Finite Difference Discretization](https://arxiv.org/abs/2610.35569) is posted as a preprint on arXiv.
+
+* September 2026 -- I begin my MS in Statistics & Data Science through the [Department of Mathematics & Statistics](https://www.pdx.edu/math/) at Portland State University (PSU). I am excited to continue my academic/research journey with our outstanding community.
