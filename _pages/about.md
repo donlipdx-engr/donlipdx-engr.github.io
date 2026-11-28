@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-**Biography:** I am a first-year MS candidate in statistics and data science at Portland State University (PSU), where I likewise did my undergraduate studies (*BS*, Mathematics & University Honors, *Cum Laude* -- 2026). I have worked on [control-theoretic algorithmic generalization guarantees](https://arxiv.org/abs/2605.08488), [quasi-Newton optimization](https://arxiv.org/abs/2607.05836), and [hardware-efficient ML](https://arxiv.org/abs/2610.00738), amongst other problems.
+**Biography:** I am a first-year MS candidate in statistics and data science at Portland State University (PSU), where I likewise did my undergraduate studies (*BS*, Mathematics & University Honors, *Cum Laude* -- 2026). I have worked on [control-theoretic algorithmic generalization guarantees](https://arxiv.org/abs/2605.08488), [quasi-Newton optimization](https://arxiv.org/abs/2607.05836), and [hardware-efficient ML](https://arxiv.org/abs/2610.00738), among other problems.
 
 **Research Interests:** Optimization (Theory) • Numerical Analysis/Methods (for PDEs) • Machine Learning (Foundations) • Scientific Computing
 
