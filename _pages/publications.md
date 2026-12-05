@@ -25,7 +25,7 @@ author_profile: true
 
 1. **Li, D.** and Kravitz, H. A Disciplined Saddle Programming Formulation of Godunov's Scheme. In Preparation. Target Venue: [The 25th International Conference of Numerical Analysis and Applied Mathematics (ICNAAM 2027)](https://icnaam.org/).
 2. **Li, D.** DORM L-BFGS: A Diagonally-Scaled Optimal Recursive Momentum Multi-Batch Quasi-Newton Method Without Full-Batch Gradient Snapshots or Sample Overlap. In Preparation.
-3. **Li, D.** NL-ADACT: Nonlinear Adjoint-Driven Thermal Hardware/Software Co-Design via Reduced-Order Model Predictive Control. In Preparation.
+3. **Li, D.** NL-ADACT: Nonlinear Adjoint-Driven Thermal Hardware/Software Co-Design via Reduced-Order Model Predictive Control. In Preparation. Target Venue: [66th IEEE Conference on Decision and Control (CDC 2027)](https://cdc2027.ieeecss.org/).
 
 
 {% include base_path %}
