@@ -20,6 +20,8 @@ redirect_from:
 
 # News
 
+* December 2026 -- [Two-Sided L-BFGS: Safeguarded Quasi-Newton Optimization with Convergence Rates for Ill-Conditioned Problems](https://arxiv.org/abs/2612.36017) is posted as a preprint on arXiv. It is an extension of [the original paper](https://arxiv.org/abs/2607.05836v1) and also branches out into scientific computing applications (computational physics and computational biochemistry).
+
 * October 2026 -- [ADACT: PDE-Constrained Thermal Hardware/Software Co-Design Adjoint-Driven Optimal Control via Finite Difference Discretization](https://arxiv.org/abs/2610.35569) is posted as a preprint on arXiv. Thanks to [Dr. Hannah Kravitz](https://www.pdx.edu/profile/exists?id=hkravitz) for her supervision of this particular research and to [Dr. Dacian N. Daescu](https://web.pdx.edu/~daescu/) for his helpful comments.
 
 * October 2026 -- [Q-MINO: A Minimal-Norm Method for Quantization-Aware Training](https://arxiv.org/abs/2610.00738) is posted as a preprint on arXiv.
