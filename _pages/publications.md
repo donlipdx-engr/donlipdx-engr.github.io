@@ -15,7 +15,7 @@ author_profile: true
 
 ## Preprints/Working Papers
 
-1. **Li, D.** Two-Sided L-BFGS: Safeguarded Quasi-Newton Optimization with Convergence Rates for Ill-Conditioned Problems. Forthcoming on arXiv. 2026. Target Venue: [SIAM Journal on Scientific Computing (SISC)](https://www.siam.org/publications/siam-journals/siam-journal-on-scientific-computing/).
+1. **Li, D.** Two-Sided L-BFGS: Safeguarded Quasi-Newton Optimization with Convergence Rates for Ill-Conditioned Problems. [online] arXiv 2612.36017. Available at: https://arxiv.org/abs/2612.36017. 2026. Target Venue: [SIAM Journal on Scientific Computing (SISC)](https://www.siam.org/publications/siam-journals/siam-journal-on-scientific-computing/).
 2. **Li, D.** ADACT: PDE-Constrained Thermal Hardware/Software Co-Design Adjoint-Driven Optimal Control via Finite Difference Discretization. [online] arXiv 2610.35569. Available at: https://arxiv.org/abs/2610.35569. 2026.
 3. **Li, D.** Q-MINO: A Minimal-Norm Method for Quantization-Aware Training. [online] arXiv 2610.00738. Available at: https://arxiv.org/abs/2610.00738. 2026.
 4. **Li, D.** Toward Well-Posed Problems in the Social Sciences: Hadamard’s Criteria as Epistemic Guardrails. [online] arXiv 2609.22321. Available at: https://arxiv.org/html/2609.22321v1. 2026. Under review at [Quality & Quantity](https://link.springer.com/journal/11135).
