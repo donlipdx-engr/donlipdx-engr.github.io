@@ -25,7 +25,7 @@ author_profile: true
 ## In Preparation
 
 1. **Li, D.** and Kravitz, H. A Disciplined Saddle Programming Formulation of Godunov's Scheme. In Preparation. Target Venue: [The 25th International Conference of Numerical Analysis and Applied Mathematics (ICNAAM 2027)](https://icnaam.org/).
-2. **Li, D.** DORM L-BFGS: A Diagonally-Scaled Optimal Recursive Momentum Multi-Batch Stochastic Quasi-Newton Method Without Full-Batch Gradient Snapshots or Sample Overlap. In Preparation. Target Venue: [SIAM Journal on Scientific Computing (SISC)](https://www.siam.org/publications/siam-journals/siam-journal-on-scientific-computing/).
+2. **Li, D.** DORM L-BFGS: A Diagonally-Scaled Optimal Recursive Momentum Stochastic Quasi-Newton Method Without Full-Batch Gradient Snapshots or Sample Overlap. In Preparation. Target Venue: [SIAM Journal on Scientific Computing (SISC)](https://www.siam.org/publications/siam-journals/siam-journal-on-scientific-computing/).
 
 
 {% include base_path %}
